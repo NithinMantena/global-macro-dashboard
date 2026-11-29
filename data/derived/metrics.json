@@ -173,11 +173,11 @@
   },
   "EA.R1": {
     "series": "EA.R1",
-    "observations": 10194,
+    "observations": 10195,
     "latest": {
-      "period": "2026-11-28",
+      "period": "2026-11-29",
       "value": 2.5,
-      "first_seen": "2026-11-28"
+      "first_seen": "2026-11-29"
     },
     "changes": {
       "3m": 0.25,
@@ -193,11 +193,11 @@
     "percentile": 79.7,
     "band": "High",
     "z_score": 1.17,
-    "window_start": "2006-11-28",
+    "window_start": "2006-11-29",
     "short_window": false,
     "stress": null,
     "stale": false,
-    "stale_after": "2026-12-08",
+    "stale_after": "2026-12-09",
     "last_change": {
       "date": "2026-09-16",
       "from": 2.25,
