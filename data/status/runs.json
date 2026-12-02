@@ -1,5 +1,43 @@
 [
   {
+    "id": "2026-12-02T01:43:23.835Z",
+    "started_at": "2026-12-02T01:43:23.835Z",
+    "finished_at": "2026-12-02T01:47:44.910Z",
+    "trigger": "schedule",
+    "tier": "scheduled",
+    "attempted": 8,
+    "ok": 2,
+    "failed": 6,
+    "new_rows": 1,
+    "revised_rows": 0,
+    "failures": [
+      {
+        "series": "EA.R1",
+        "error": "Request failed: timed out after 60s"
+      },
+      {
+        "series": "EA.R2",
+        "error": "Request failed: timed out after 60s"
+      },
+      {
+        "series": "US.I1",
+        "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs)."
+      },
+      {
+        "series": "US.L1",
+        "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs)."
+      },
+      {
+        "series": "US.R1",
+        "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs)."
+      },
+      {
+        "series": "US.R2",
+        "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs)."
+      }
+    ]
+  },
+  {
     "id": "2026-11-30T18:45:55.921Z",
     "started_at": "2026-11-30T18:45:55.921Z",
     "finished_at": "2026-11-30T18:50:17.587Z",
