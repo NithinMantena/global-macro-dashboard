@@ -16,11 +16,11 @@
   },
   "US.I1": {
     "source_key": null,
-    "last_attempt": "2026-12-18T12:16:10.994Z",
+    "last_attempt": "2026-12-19T11:41:50.949Z",
     "last_success": null,
     "result": "error",
     "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs).",
-    "consecutive_failures": 66,
+    "consecutive_failures": 67,
     "new_rows": 0,
     "revised_rows": 0,
     "total_rows": 0,
@@ -31,11 +31,11 @@
   },
   "US.L1": {
     "source_key": null,
-    "last_attempt": "2026-12-18T12:16:10.994Z",
+    "last_attempt": "2026-12-19T11:41:50.949Z",
     "last_success": null,
     "result": "error",
     "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs).",
-    "consecutive_failures": 66,
+    "consecutive_failures": 67,
     "new_rows": 0,
     "revised_rows": 0,
     "total_rows": 0,
@@ -46,11 +46,11 @@
   },
   "US.R1": {
     "source_key": null,
-    "last_attempt": "2026-12-18T12:16:10.994Z",
+    "last_attempt": "2026-12-19T11:41:50.949Z",
     "last_success": null,
     "result": "error",
     "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs).",
-    "consecutive_failures": 66,
+    "consecutive_failures": 67,
     "new_rows": 0,
     "revised_rows": 0,
     "total_rows": 0,
@@ -61,11 +61,11 @@
   },
   "US.R2": {
     "source_key": null,
-    "last_attempt": "2026-12-18T12:16:10.994Z",
+    "last_attempt": "2026-12-19T11:41:50.949Z",
     "last_success": null,
     "result": "error",
     "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs).",
-    "consecutive_failures": 66,
+    "consecutive_failures": 67,
     "new_rows": 0,
     "revised_rows": 0,
     "total_rows": 0,
@@ -91,8 +91,8 @@
   },
   "EA.I1": {
     "source_key": "eurostat:prc_hicp_minr?freq=M&unit=RCH_A&coicop18=TOTAL&geo=EA",
-    "last_attempt": "2026-12-18T12:16:10.994Z",
-    "last_success": "2026-12-18T12:16:10.994Z",
+    "last_attempt": "2026-12-19T11:41:50.949Z",
+    "last_success": "2026-12-19T11:41:50.949Z",
     "result": "ok",
     "error": null,
     "consecutive_failures": 0,
@@ -102,12 +102,12 @@
     "oldest_period": "1997-01-01",
     "newest_period": "2026-11-01",
     "source_updated": "2026-12-17T11:00:00+0100",
-    "duration_ms": 857
+    "duration_ms": 1119
   },
   "EA.L1": {
     "source_key": "eurostat:une_rt_m?freq=M&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&geo=EA21",
-    "last_attempt": "2026-12-18T12:16:11.025Z",
-    "last_success": "2026-12-18T12:16:11.025Z",
+    "last_attempt": "2026-12-19T11:41:50.982Z",
+    "last_success": "2026-12-19T11:41:50.982Z",
     "result": "ok",
     "error": null,
     "consecutive_failures": 0,
@@ -116,13 +116,13 @@
     "total_rows": 322,
     "oldest_period": "2000-01-01",
     "newest_period": "2026-10-01",
-    "source_updated": "2026-12-17T23:00:00+0100",
-    "duration_ms": 814
+    "source_updated": "2026-12-18T23:00:00+0100",
+    "duration_ms": 1082
   },
   "EA.R1": {
     "source_key": "dbnomics:ECB/FM/D.U2.EUR.4F.KR.DFR.LEV",
-    "last_attempt": "2026-12-18T12:16:11.026Z",
-    "last_success": "2026-12-18T12:16:11.026Z",
+    "last_attempt": "2026-12-19T11:41:50.983Z",
+    "last_success": "2026-12-19T11:41:50.983Z",
     "result": "ok",
     "error": null,
     "consecutive_failures": 0,
@@ -132,12 +132,12 @@
     "oldest_period": "1999-01-01",
     "newest_period": "2026-12-12",
     "source_updated": "2026-12-15T06:17:20.942Z",
-    "duration_ms": 1789
+    "duration_ms": 2042
   },
   "EA.R2": {
     "source_key": "dbnomics:ECB/IRS/M.U2.L.L40.CI.0000.EUR.N.Z",
-    "last_attempt": "2026-12-18T12:16:11.029Z",
-    "last_success": "2026-12-18T12:16:11.029Z",
+    "last_attempt": "2026-12-19T11:41:50.984Z",
+    "last_success": "2026-12-19T11:41:50.984Z",
     "result": "ok",
     "error": null,
     "consecutive_failures": 0,
@@ -147,6 +147,6 @@
     "oldest_period": "1990-12-01",
     "newest_period": "2026-11-01",
     "source_updated": "2026-12-12T05:09:00.721Z",
-    "duration_ms": 1008
+    "duration_ms": 1196
   }
 }
