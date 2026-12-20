@@ -1,5 +1,43 @@
 [
   {
+    "id": "2026-12-20T11:49:44.189Z",
+    "started_at": "2026-12-20T11:49:44.189Z",
+    "finished_at": "2026-12-20T11:50:07.193Z",
+    "trigger": "schedule",
+    "tier": "scheduled",
+    "attempted": 8,
+    "ok": 2,
+    "failed": 6,
+    "new_rows": 0,
+    "revised_rows": 0,
+    "failures": [
+      {
+        "series": "EA.R1",
+        "error": "HTTP 500: {\"_meta\":{\"version\":\"22.1.17\"},\"message\":\"500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.\"}"
+      },
+      {
+        "series": "EA.R2",
+        "error": "HTTP 500: {\"_meta\":{\"version\":\"22.1.17\"},\"message\":\"500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.\"}"
+      },
+      {
+        "series": "US.I1",
+        "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs)."
+      },
+      {
+        "series": "US.L1",
+        "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs)."
+      },
+      {
+        "series": "US.R1",
+        "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs)."
+      },
+      {
+        "series": "US.R2",
+        "error": "FRED_API_KEY is not set. Add it as a repository secret (or to .env for local runs)."
+      }
+    ]
+  },
+  {
     "id": "2026-12-19T11:41:50.948Z",
     "started_at": "2026-12-19T11:41:50.948Z",
     "finished_at": "2026-12-19T11:41:53.034Z",
